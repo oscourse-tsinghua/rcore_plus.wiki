@@ -11,8 +11,8 @@
   - RustOS 增加 Sv39 支持, 在 qemu 上测试
 
 2. RustOS 跑在真板子上
-  - sifive
   - labeled RISC-V: 需要进一步修改 RustOS
+  - sifive
 
 3. 希望 RustOS 能跑 biscuit 跑的应用和 sv6 跑的应用, 相当 benchmark
   - 调研 biscuit / sv6: 跑了什么应用, 应用需要那些 syscall
