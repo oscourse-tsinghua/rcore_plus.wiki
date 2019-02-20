@@ -3,14 +3,14 @@
  - middle term: porting musl, rust std on x86-64/aarch64/rv32/64
  - short term: porting litc and some C apps on x86-64
 
-## 2019.01.19
+## 2019.02.19
  - cy: analyze litc in biscuit. found litc is a customized libc for C/C++ apps(such as redis, nginx) on biscuit x86-64
- - wrj: begin port litc on rcore x86-64
+ - wrj: found musl is statically linked to Rust std, hard to customize. begin port litc on rcore x86-64
 
-## 2019.01.18
+## 2019.02.18
  - cy: try to run&analyze biscuit. install goland IDE, clion IDE
  - wrj: try to analyze musl libc
 
-## 2019.01.17
+## 2019.02.17
  - cy: read biscuit osdi'18 paper
- - wrj write a analysis doc for syscalls in biscuit
+ - wrj: write a analysis doc for syscalls in biscuit
