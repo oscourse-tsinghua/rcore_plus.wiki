@@ -1,3 +1,8 @@
+## plan
+ - long term: porting glibc, rustc
+ - middle term: porting musl, rust std on x86-64/aarch64/rv32/64
+ - short term: porting litc and some C apps on x86-64
+
 ## 2019.01.19
  - cy: analyze litc in biscuit. found litc is a customized libc for C/C++ apps(such as redis, nginx) on biscuit x86-64
  - wrj: begin port litc on rcore x86-64
