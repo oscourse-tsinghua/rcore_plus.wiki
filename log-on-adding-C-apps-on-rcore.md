@@ -14,3 +14,7 @@
 ## 2019.02.17
  - cy: read biscuit osdi'18 paper
  - wrj: write a analysis doc for syscalls in biscuit
+
+## reference
+ - [litc](https://github.com/mit-pdos/biscuit/tree/master/biscuit/user)
+ - [musl](http://www.musl-libc.org/)
