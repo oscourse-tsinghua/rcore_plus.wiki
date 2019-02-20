@@ -1,0 +1,11 @@
+## 2019.01.17
+ - cy: read biscuit osdi'18 paper
+ - wrj write a analysis doc for syscalls in biscuit
+
+## 2019.01.18
+ - cy: try to run&analyze biscuit. install goland IDE, clion IDE
+ - wrj: try to analyze musl libc
+
+## 2019.01.19
+ - cy: analyze litc in biscuit. found litc is a customized libc for C/C++ apps(such as redis, nginx) on biscuit x86-64
+ - wrj: begin port litc on rcore x86-64
