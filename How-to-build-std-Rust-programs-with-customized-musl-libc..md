@@ -30,8 +30,7 @@ rustup override set nightly
 添加文件`.cargo/config`：
 ```toml
 [target.x86_64-unknown-linux-musl]
-# For macOS:
-# linker = "x86_64-linux-musl-gcc"
+linker = "rust-lld"
 rustflags = [
     "-C", "panic=abort",
     "-L", "<path/to/musl/lib>"
