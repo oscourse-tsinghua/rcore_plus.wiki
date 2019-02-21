@@ -13,8 +13,15 @@
   sudo apt install musl-dev
   ```
 
+首先定制并编译musl，之后在`build/lib`目录下应该能找到`libc.a`,`crt*.o`等文件。
 
-在项目中：
+这里我们需要做一步Hack，在`lib`中创建一个空的`libunwind.a`，以骗过Rust编译器：
+
+```shell
+cp libm.a libunwind.a
+```
+
+接下来，在项目目录下：
 
 ```shell
 rustup override set nightly
@@ -37,35 +44,7 @@ rustflags = [
 std = {}
 ```
 
-修改std源码，去掉unwind：
-
-std位于目录`$(rustc --print sysroot)/lib/rustlib/src/rust/src/libstd`
-
-修改`lib.rs`：
-```diff
-264c264
-< #![feature(panic_unwind)]
----
-> //#![feature(panic_unwind)]
-328,330c328,330
-< #[doc(masked)]
-< #[allow(unused_extern_crates)]
-< extern crate unwind;
----
-> //#[doc(masked)]
-> //#[allow(unused_extern_crates)]
-> //extern crate unwind;
-```
-
-修改`Cargo.toml`：
-```diff
-23c23
-< unwind = { path = "../libunwind" }
----
-> #unwind = { path = "../libunwind" }
-```
-
-回到项目目录，编译：
+编译：
 ```shell
 # For Linux:
 export TARGET_CC=musl-gcc
