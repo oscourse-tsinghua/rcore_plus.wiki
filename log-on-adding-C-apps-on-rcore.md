@@ -3,6 +3,11 @@
  - middle term: porting musl, rust std on x86-64/aarch64/rv32/64
  - short term: porting litc and some C apps on x86-64
 
+## 2019.02.21
+ - wrj:
+   - support simple Biscuit programs: echo, hello, cat
+   - success to build std with customized musl using xargo
+
 ## 2019.02.20
  - wrj: modify rcore syscall id to [Linux64](https://syscalls64.paolostivanin.com). prepare [rcore-user](https://github.com/wangrunji0408/rcore_user/tree/linux64-syscall) repo. 
 
