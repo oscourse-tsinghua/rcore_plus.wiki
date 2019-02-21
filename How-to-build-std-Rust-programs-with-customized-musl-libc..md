@@ -1,6 +1,10 @@
 工具链：
 - Rust nightly
 - xargo(rust-src)
+  ```shell
+  cargo install xargo
+  rustup component add rust-src
+  ```
 - musl-gcc:
   ```shell
   # For macOS:
