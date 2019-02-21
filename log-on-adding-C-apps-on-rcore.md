@@ -1,5 +1,5 @@
 ## plan
- - long term: porting glibc, rustc
+ - long term: porting glibc, rustc, add all kinds of apps(GUI, net, games,...) in rcore.
  - middle term: porting musl, rust std on x86-64/aarch64/rv32/64
  - short term: porting litc and some C apps on x86-64
 
