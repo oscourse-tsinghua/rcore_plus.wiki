@@ -2,6 +2,10 @@
  - long term: a parallel tcpip stack (like zygos/IX/mTCP)
  - short term: a tcpip stack support real NICs and apps.
 
+## 2019.02.21
+ zqy: 写了一个简单的网络程序echoserver， 可以用于测试网络协议栈的性能，只使用了pthread和network的api，目前跑在linux上，未来希望可以移植到 lit.c上. server端只是简单的将收到的数据返回给client端，client目前有两个版本， sender和recver异步的版本可以直接跑到最大带宽，但是不能控制速率，同步的版本可以通过控制线程数和buf_size来控制速率. 代码在https://github.com/deltavoid/echoserver
+ cy:  根据lxy的论文, 内核态/用户态的动态内存分配与回收, 中断在高速网络传输中占了很大的开销. 也许smoltcp的特征适合高速网络的测试.  有空也看看ixy的论文吧.
+ 
 ## 2019.02.19
  - zqy: analyze: 
    - https://github.com/m-labs/smoltcp
