@@ -9,6 +9,8 @@
   ```shell
   # For macOS:
   brew install FiloSottile/musl-cross/musl-cross
+  # For ubuntu
+  sudo apt install musl-dev
   ```
 
 
