@@ -3,6 +3,10 @@
  - middle term: USB/BLOCK/GPU ...drvs
  - shot term: real NIC driver(82599), virt NIC E1000
 
+## 2019.02.22 
+ - zqy: ixy.c, ixy.rs could run on x86-64.
+ - cy: read info about user mode/level interrupt, vfio, iommu...
+
 ## 2019.02.21
  - cy: read 2018-ixy-rust/c.pdf. read code.
 ## 2019.02.20
