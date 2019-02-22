@@ -32,6 +32,7 @@ rustup override set nightly
 [target.x86_64-unknown-linux-musl]
 linker = "rust-lld"
 rustflags = [
+    "-C", "target-feature=-mmx,-sse,+soft-float",
     "-C", "panic=abort",
     "-L", "<path/to/musl/lib>"
 ]
