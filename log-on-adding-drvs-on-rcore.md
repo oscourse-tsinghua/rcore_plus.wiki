@@ -17,6 +17,12 @@
 ## reference
 ### NIC datasheet
  - [82599 datasheet](https://www.intel.com/content/www/us/en/embedded/products/networking/82599-10-gbe-controller-datasheet.html?asset=2377)
+   - init device: section 4.6.3
+   - initialize link (auto negotiation): section 4.6.4
+   - statistical counters: section 4.6.5
+   - init rx: section 4.6.7
+   - init tx: section 4.6.8
+
 ### device pass-through
 - https://www.chenyudong.com/archives/add-pci-pass-through-device-to-guest-vm-with-libvirt-and-qemu.html
 - https://askubuntu.com/questions/729013/ubuntu-server-kvm-passthrough-pci-device
