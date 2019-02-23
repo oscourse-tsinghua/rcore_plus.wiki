@@ -13,3 +13,11 @@
  - cy: read docs, codes in https://github.com/ixy-languages, watch [ixy video](https://media.ccc.de/v/35c3-9670-safe_and_secure_drivers_in_high-level_languages#t=0) 
 ## before 2019.01.19
  - cjj: added virtio gpu/block/net... drvs in rcore
+
+## reference
+### device pass-through
+- https://www.chenyudong.com/archives/add-pci-pass-through-device-to-guest-vm-with-libvirt-and-qemu.html
+- https://askubuntu.com/questions/729013/ubuntu-server-kvm-passthrough-pci-device
+- https://blog.csdn.net/yzy1103203312/article/details/81092647
+- https://blog.csdn.net/dwj1979/article/details/85232191
+- https://blog.csdn.net/richardysteven/article/details/9008971
