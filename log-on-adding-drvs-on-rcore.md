@@ -16,7 +16,7 @@
 
 ## reference
 ### NIC datasheet
- -[82599 datasheet](https://www.intel.com/content/www/us/en/embedded/products/networking/82599-10-gbe-controller-datasheet.html?asset=2377)
+ - [82599 datasheet](https://www.intel.com/content/www/us/en/embedded/products/networking/82599-10-gbe-controller-datasheet.html?asset=2377)
 ### device pass-through
 - https://www.chenyudong.com/archives/add-pci-pass-through-device-to-guest-vm-with-libvirt-and-qemu.html
 - https://askubuntu.com/questions/729013/ubuntu-server-kvm-passthrough-pci-device
