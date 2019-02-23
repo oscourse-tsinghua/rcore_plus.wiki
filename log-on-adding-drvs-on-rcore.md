@@ -23,9 +23,13 @@
    - init rx: section 4.6.7
    - init tx: section 4.6.8
 
+### PCI_Express/APIC/IOAPIC
+ - https://wiki.osdev.org/APIC
+ - https://wiki.osdev.org/PCI_Express
+
 ### device pass-through
-- https://www.chenyudong.com/archives/add-pci-pass-through-device-to-guest-vm-with-libvirt-and-qemu.html
-- https://askubuntu.com/questions/729013/ubuntu-server-kvm-passthrough-pci-device
-- https://blog.csdn.net/yzy1103203312/article/details/81092647
-- https://blog.csdn.net/dwj1979/article/details/85232191
-- https://blog.csdn.net/richardysteven/article/details/9008971
+ - https://www.chenyudong.com/archives/add-pci-pass-through-device-to-guest-vm-with-libvirt-and-qemu.html
+ - https://askubuntu.com/questions/729013/ubuntu-server-kvm-passthrough-pci-device
+ - https://blog.csdn.net/yzy1103203312/article/details/81092647
+ - https://blog.csdn.net/dwj1979/article/details/85232191
+ - https://blog.csdn.net/richardysteven/article/details/9008971
