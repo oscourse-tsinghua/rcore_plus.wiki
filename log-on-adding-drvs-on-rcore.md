@@ -26,7 +26,7 @@
 ### PCI_Express/APIC/IOAPIC
  - https://wiki.osdev.org/APIC
  - https://wiki.osdev.org/PCI_Express
-
+ - [Linux PCI 驱动](http://www.deansys.com/doc/ldd3/ch12.html#ftn.id469852)
 ### device pass-through
  - https://www.chenyudong.com/archives/add-pci-pass-through-device-to-guest-vm-with-libvirt-and-qemu.html
  - https://askubuntu.com/questions/729013/ubuntu-server-kvm-passthrough-pci-device
