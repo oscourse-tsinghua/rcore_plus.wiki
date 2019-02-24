@@ -4,7 +4,10 @@
  - short term: porting litc and some C apps on x86-64
 
 ## 2019.02.24
- - wrj: support set fs base (for TLS)
+ - wrj: 
+    - support set fs base (for TLS)
+    - then met unknown bug on musl (access address 0). it's hard to debug without backtrace...
+    - Biscuit litc has only one TLS variable: `errno`. Just remove `__thread` from `litc.[c|h]`, then a lot of programs are runnable.
 
 ## 2019.02.22
  - wrj: update fs. refactor. implementing mmap.
