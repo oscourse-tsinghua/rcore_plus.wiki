@@ -3,6 +3,9 @@
  - middle term: porting musl, rust std on x86-64/aarch64/rv32/64
  - short term: porting litc and some C apps on x86-64
 
+## 2019.02.24
+ - wrj: support set fs base (for TLS)
+
 ## 2019.02.22
  - wrj: update fs. refactor. implementing mmap.
  - jyk: read/repeat wrj's work
