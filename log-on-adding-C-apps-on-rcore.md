@@ -3,6 +3,9 @@
  - middle term: porting musl, rust std on x86-64/aarch64/rv32/64
  - short term: porting litc and some C apps on x86-64
 
+## 2019.02.25
+ - jyk: support simple Biscuit programs on AArch64: echo, hello, cat
+
 ## 2019.02.24
  - wrj: 
     - support set fs base (for TLS)
