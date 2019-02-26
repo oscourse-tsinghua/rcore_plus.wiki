@@ -8,6 +8,7 @@
 
 ## 2019.02.25
  - cjj: probe pci device with mmio address
+ - zqy: running ixy.c in kvm with pass-through 82599NIC
 
 ## 2019.02.22 
  - zqy: ixy.c, ixy.rs could run on x86-64.
