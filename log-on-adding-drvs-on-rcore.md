@@ -3,6 +3,9 @@
  - middle term: USB/BLOCK/GPU ...drvs
  - shot term: real NIC driver(82599), virt NIC E1000
 
+## 2019.02.26
+ - cjj: early e1000 net driver implementation
+
 ## 2019.02.25
  - cjj: probe pci device with mmio address
 
