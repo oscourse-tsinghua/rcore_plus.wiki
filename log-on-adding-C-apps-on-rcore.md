@@ -13,6 +13,9 @@
   - One for the fresh copy for other threads. Kernel tells user its position by passing `kinfo_t` to entry.
 - When creating a new thread, user first copies the fresh TLS, then pass the new address in `tfork_t` to kernel in `sys_fork`. Kernel will set thread pointer (`fsbase`) to it for the new thread.
 
+### jyk
+ - fixed a bug: when the context switch occurs in InactivePageTable::edit() or InactivePageTable::with() which modify TTBR1_EL1 temporarily, TTBR1_EL1 can be restored to the unmodified value after context switch.
+
 ## 2019.02.25
  - jyk: support simple Biscuit programs on AArch64: echo, hello, cat
 
