@@ -3,6 +3,16 @@
  - middle term: porting musl, rust std on x86-64/aarch64/rv32/64
  - short term: porting litc and some C apps on x86-64
 
+## 2019.02.27
+
+### wrj: How does Biscuit implement TLS
+- All TLS data is declared with `__thread` and put into `tdata` or `tbss` section in ELF.
+- User accesses TLS data through 'thread pointer' (x86_64: `fs`, aarch64: `TPIDR_EL0`, riscv: `tp`)
+- When a process starts, kernel put 2 copies of TLS section into its stack. 
+  - One for the first thread. Thread pointer (`fsbase`) is set to there.
+  - One for the fresh copy for other threads. Kernel tells user its position by passing `kinfo_t` to entry.
+- When creating a new thread, user first copies the fresh TLS, then pass the new address in `tfork_t` to kernel in `sys_fork`. Kernel will set thread pointer (`fsbase`) to it for the new thread.
+
 ## 2019.02.25
  - jyk: support simple Biscuit programs on AArch64: echo, hello, cat
 
