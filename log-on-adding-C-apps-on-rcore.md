@@ -21,6 +21,9 @@
 
 See `static_init_tls()` in `__init_tls.c` for details.
 
+### wrj:
+ - support TLS for musl. test [coreutils](https://github.com/uutils/coreutils): true, echo
+
 ### jyk
  - fixed a bug: when the context switch occurs in `InactivePageTable::edit()` or `InactivePageTable::with()` which modify `TTBR1_EL1` temporarily, `TTBR1_EL1` can be restored to the unmodified value after context switch.
 
