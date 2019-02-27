@@ -1,4 +1,4 @@
-rCore Plus syscall implementation status:
+## Syscall
 
 |status|description|
 |-|-|
@@ -73,3 +73,70 @@ rCore Plus syscall implementation status:
 | **SYS_PROF**       |            | ❌‼️         | ?                   |
 | **SYS_THREXIT**    |            | ❌‼️         | ?                   |
 | **SYS_ARCH_PRCTL**    |            | ❎         | 支持set fsbase |
+
+## Program
+|program|status|
+|-------|------|
+|bimage||
+|bmgc||
+|bmgc2||
+|bmopen||
+|bmread||
+|bmsmallfile||
+|bmwrite||
+|cat|✅|
+|cksum||
+|cls||
+|conio||
+|ebizzy||
+|echo|✅|
+|fault||
+|fault2||
+|fcgi||
+|fork||
+|fsbigwrite||
+|fscreat||
+|fsfree||
+|fslink||
+|fsmkdir||
+|fstest||
+|fsunlink||
+|fswrite||
+|fweb||
+|getpid||
+|goodcit||
+|halp||
+|head||
+|hello|✅|
+|init||
+|kill||
+|killtest||
+|largefile||
+|less||
+|lnc||
+|ls||
+|lsh||
+|mkdir||
+|mknodtest||
+|mmapbench||
+|mmaptest||
+|mv||
+|pipetest||
+|pthtests||
+|pwd||
+|reboot||
+|rmtree||
+|rshd||
+|sfork||
+|sleep||
+|smallfile||
+|sockettest||
+|stress||
+|sync||
+|thtests||
+|time||
+|touch||
+|true|✅|
+|uname|✅|
+|unlink||
+|usertests||
