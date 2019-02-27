@@ -13,6 +13,14 @@
   - One for the fresh copy for other threads. Kernel tells user its position by passing `kinfo_t` to entry.
 - When creating a new thread, user first copies the fresh TLS, then pass the new address in `tfork_t` to kernel in `sys_fork`. Kernel will set thread pointer (`fsbase`) to it for the new thread.
 
+### wrj: How does musl implement TLS
+- ELF header is contained in the first page of rodata section. It will be loaded into process memory.
+- Musl looks up the [auxiliary vectors](http://articles.manugarg.com/aboutelfauxiliaryvectors) in the initial stack, to find the location of ELF header. The aux vectors should contain these entries: `AT_PHDR`, `AT_PHNUM`, `AT_PHENT`. 
+- Then it parses the header to find TLS section.
+- For each thread, it allocates space and copies the fresh TLS data, then set `fsbase` through `sys_arch_prctl`.
+
+See `static_init_tls()` in `__init_tls.c` for details.
+
 ### jyk
  - fixed a bug: when the context switch occurs in `InactivePageTable::edit()` or `InactivePageTable::with()` which modify `TTBR1_EL1` temporarily, `TTBR1_EL1` can be restored to the unmodified value after context switch.
 
