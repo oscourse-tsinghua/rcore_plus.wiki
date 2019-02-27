@@ -73,6 +73,7 @@
 | **SYS_PROF**       |            | ❌‼️         | ?                   |
 | **SYS_THREXIT**    |            | ❌‼️         | ?                   |
 | **SYS_ARCH_PRCTL**    |            | ❎         | 支持set fsbase |
+| **SYS_EXIT_GROUP**    | proc       | ❎         | 同sys_exit，未考虑多线程 |
 
 ## Program
 |program|status|
