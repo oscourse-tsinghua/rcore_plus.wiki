@@ -3,11 +3,12 @@
 |status|description|
 |-|-|
 |✅| 完全实现 |
-|❎| 基本实现 差参数 |
+|🔰| 基本实现 差参数 |
 |⚠️| 尚未实现 但只差接口 内部功能已经实现 |
 |❌| 未实现 但很容易 |
 |❌❗️| 未实现 有一定工作量 | 
 |❌‼️| 未实现 需要重构/从头实现整个模块 |
+|✖️| 暂时无需实现 |
 
 |                    | **module** | **status** | **note**            |
 | ------------------ | ---------- | ---------- | ------------------- |
@@ -15,8 +16,8 @@
 | **SYS_WRITE**      | file       | ✅          |                     |
 | **SYS_OPEN**       | file       | ✅          |             |
 | **SYS_CLOSE**      | file       | ✅          |                     |
-| **SYS_STAT**       | file       | ❎          |            |
-| **SYS_FSTAT**      | file       | ❎          |            |
+| **SYS_STAT**       | file       | 🔰          |            |
+| **SYS_FSTAT**      | file       | 🔰          |            |
 | **SYS_POLL**       | file       | ❌❗️         | 需为fs引入事件机制  |
 | **SYS_LSEEK**      | file       | ✅          |                     |
 | **SYS_FCNTL**      | file       | ❌❗️         |                     |
@@ -44,18 +45,18 @@
 | **SYS_FORK**       | proc       | ⚠️          | Biscuit中与sys_clone合一，这部分尚未实现 |
 | **SYS_EXECV**      | proc       | ✅          |                     |
 | **SYS_EXIT**       | proc       | ✅          |                     |
-| **SYS_WAIT4**     | proc       | ❎          |                     |
+| **SYS_WAIT4**     | proc       | 🔰          |                     |
 | **SYS_GETTID**     | proc       | ⚠️          |                     |
-| **SYS_NANOSLEEP**  | proc       | ❎          |                     |
-| **SYS_KILL**       | proc       | ❎          | 差signal参数        |
+| **SYS_NANOSLEEP**  | proc       | 🔰          |                     |
+| **SYS_KILL**       | proc       | 🔰          | 差signal参数        |
 | **SYS_SIGACT**     | proc       | ✖️         | Biscuit未实现signal          |
 | **SYS_PAUSE**      | proc       | ✖️         | Biscuit未实现signal          |
 | **SYS_GETRLMT**    | resource   | ❌          |                     |
 | **SYS_SETRLMT**    | resource   | ❌❗️         |                     |
 | **SYS_GETRUSG**    | resource   | ❌          |                     |
 | **SYS_INFO**       | resource   | ❌          |                     |
-| **SYS_SOCKET**     | socket     | ❎          | 需补充udp，修复raw以支持ping |
-| **SYS_CONNECT**    | socket     | ❎          | 需补充udp            |
+| **SYS_SOCKET**     | socket     | 🔰          | 需补充udp，修复raw以支持ping |
+| **SYS_CONNECT**    | socket     | 🔰          | 需补充udp            |
 | **SYS_ACCEPT**     | socket     | ❌‼️         |                     |
 | **SYS_SENDTO**     | socket     | ❌‼️         |                     |
 | **SYS_RECVFROM**   | socket     | ❌‼️         |                     |
@@ -68,12 +69,12 @@
 | **SYS_GETSOCKOPT** | socket     | ❌‼️         |                     |
 | **SYS_SETSOCKOPT** | socket     | ❌‼️         |                     |
 | **SYS_FUTEX**      | sync       | ❌❗️         |                     |
-| **SYS_GETTOD**     | sys        | ❎          |                     |
+| **SYS_GETTOD**     | sys        | 🔰          |                     |
 | **SYS_REBOOT**     | sys        | ❌❗️         |                     |
 | **SYS_PROF**       |            | ❌‼️         | ?                   |
 | **SYS_THREXIT**    |            | ❌‼️         | ?                   |
-| **SYS_ARCH_PRCTL**    |            | ❎         | 支持set fsbase |
-| **SYS_EXIT_GROUP**    | proc       | ❎         | 同sys_exit，未考虑多线程 |
+| **SYS_ARCH_PRCTL**    |            | 🔰         | 支持set fsbase |
+| **SYS_EXIT_GROUP**    | proc       | 🔰         | 同sys_exit，未考虑多线程 |
 
 ## Program
 |program|status|
