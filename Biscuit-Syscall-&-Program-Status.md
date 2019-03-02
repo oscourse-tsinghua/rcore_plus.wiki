@@ -23,15 +23,17 @@
 | **SYS_POLL**       | file       | ❌❗️         | 需为fs引入事件机制  |
 | **SYS_LSEEK**      | file       | ✅          |                     |
 | **SYS_FCNTL**      | file       | ❌❗️         |                     |
-| **SYS_TRUNC**      | file       | ⚠️          |                     |
-| **SYS_FTRUNC**     | file       | ⚠️          |                     |
+| **SYS_FSYNC**      | file       | ✅          |                     |
+| **SYS_FDATASYNC**  | file       | ✅          |                     |
+| **SYS_TRUNC**      | file       | ✅          |                     |
+| **SYS_FTRUNC**     | file       | ✅          |                     |
 | **SYS_GETDENT64**     | file       | ✅          |                     |
 | **SYS_GETCWD**     | file       | ✅          |                     |
 | **SYS_CHDIR**      | file       | ✅          |                     |
 | **SYS_RENAME**     | file       | 🐞          |                     |
 | **SYS_MKDIR**      | file       | ✅          |                     |
-| **SYS_LINK**       | file       | ⚠️          |                     |
-| **SYS_UNLINK**     | file       | ⚠️          |                     |
+| **SYS_LINK**       | file       | ✅          |                     |
+| **SYS_UNLINK**     | file       | ✅          |                     |
 | **SYS_READV**      | file       | ✅          |                     |
 | **SYS_WRITEV**     | file       | ✅          |                     |
 | **SYS_ACCESS**     | file       | ❌          |                     |
