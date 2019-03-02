@@ -16,13 +16,15 @@
 | **SYS_WRITE**      | file       | ✅          |                     |
 | **SYS_OPEN**       | file       | ✅          |             |
 | **SYS_CLOSE**      | file       | ✅          |                     |
-| **SYS_STAT**       | file       | 🔰          |            |
-| **SYS_FSTAT**      | file       | 🔰          |            |
+| **SYS_STAT**       | file       | 🔰          | handle symlink           |
+| **SYS_FSTAT**      | file       | 🔰          | handle symlink           |
+| **SYS_LSTAT**      | file       | ✅          |            |
 | **SYS_POLL**       | file       | ❌❗️         | 需为fs引入事件机制  |
 | **SYS_LSEEK**      | file       | ✅          |                     |
 | **SYS_FCNTL**      | file       | ❌❗️         |                     |
 | **SYS_TRUNC**      | file       | ⚠️          |                     |
 | **SYS_FTRUNC**     | file       | ⚠️          |                     |
+| **SYS_GETDENT64**     | file       | ✅          |                     |
 | **SYS_GETCWD**     | file       | ⚠️          |                     |
 | **SYS_CHDIR**      | file       | ❌          |                     |
 | **SYS_RENAME**     | file       | ⚠️          |                     |
@@ -116,7 +118,7 @@
 |largefile||
 |less||
 |lnc||
-|ls||
+|ls|✅|
 |lsh||
 |mkdir||
 |mknodtest||
