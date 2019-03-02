@@ -3,6 +3,7 @@
 |status|description|
 |-|-|
 |✅| 完全实现 |
+|🐞| 基本实现 有Bug |
 |🔰| 基本实现 差参数 |
 |⚠️| 尚未实现 但只差接口 内部功能已经实现 |
 |❌| 未实现 但很容易 |
@@ -25,10 +26,10 @@
 | **SYS_TRUNC**      | file       | ⚠️          |                     |
 | **SYS_FTRUNC**     | file       | ⚠️          |                     |
 | **SYS_GETDENT64**     | file       | ✅          |                     |
-| **SYS_GETCWD**     | file       | ⚠️          |                     |
-| **SYS_CHDIR**      | file       | ❌          |                     |
-| **SYS_RENAME**     | file       | ⚠️          |                     |
-| **SYS_MKDIR**      | file       | ⚠️          |                     |
+| **SYS_GETCWD**     | file       | ✅          |                     |
+| **SYS_CHDIR**      | file       | ✅          |                     |
+| **SYS_RENAME**     | file       | 🐞          |                     |
+| **SYS_MKDIR**      | file       | ✅          |                     |
 | **SYS_LINK**       | file       | ⚠️          |                     |
 | **SYS_UNLINK**     | file       | ⚠️          |                     |
 | **SYS_READV**      | file       | ✅          |                     |
@@ -43,13 +44,14 @@
 | **SYS_MMAP**       | mem        | ❌❗️         | 已经实现了用于malloc的匿名映射 |
 | **SYS_MUNMAP**     | mem        | 🔰         | 未考虑传入的参数仅为映射的一部分的情况                  |
 | **SYS_GETPID**     | proc       | ✅          |                     |
-| **SYS_GETPPID**    | proc       | ⚠️          |                     |
-| **SYS_FORK**       | proc       | ⚠️          | Biscuit中与sys_clone合一，这部分尚未实现 |
+| **SYS_GETPPID**    | proc       | ✅          |                     |
+| **SYS_CLONE**       | proc       | ❌❗️          | Biscuit中与sys_fork合一 |
+| **SYS_FORK**       | proc       | ✅          |                     |
 | **SYS_EXECV**      | proc       | ✅          |                     |
 | **SYS_EXIT**       | proc       | ✅          |                     |
-| **SYS_WAIT4**     | proc       | 🔰          |                     |
+| **SYS_WAIT4**     | proc       | 🔰          | 还是以前的waitpid |
 | **SYS_GETTID**     | proc       | ⚠️          |                     |
-| **SYS_NANOSLEEP**  | proc       | 🔰          |                     |
+| **SYS_NANOSLEEP**  | proc       | 🔰          | 还是以前的sleep            |
 | **SYS_KILL**       | proc       | 🔰          | 差signal参数        |
 | **SYS_SIGACT**     | proc       | ✖️         | Biscuit未实现signal          |
 | **SYS_PAUSE**      | proc       | ✖️         | Biscuit未实现signal          |
@@ -71,12 +73,13 @@
 | **SYS_GETSOCKOPT** | socket     | ❌‼️         |                     |
 | **SYS_SETSOCKOPT** | socket     | ❌‼️         |                     |
 | **SYS_FUTEX**      | sync       | ❌❗️         |                     |
-| **SYS_GETTOD**     | sys        | 🔰          |                     |
+| **SYS_GETTOD**     | time        | 🔰          |                     |
 | **SYS_REBOOT**     | sys        | ❌❗️         |                     |
 | **SYS_PROF**       |            | ❌‼️         | ?                   |
 | **SYS_THREXIT**    |            | ❌‼️         | ?                   |
 | **SYS_ARCH_PRCTL**    |            | 🔰         | 支持set fsbase |
 | **SYS_EXIT_GROUP**    | proc       | 🔰         | 同sys_exit，未考虑多线程 |
+| **SYS_TIME**    | time       | ✅         | |
 
 ## Program
 |program|status|
@@ -118,7 +121,7 @@
 |largefile||
 |less||
 |lnc||
-|ls|✅|
+|ls||
 |lsh||
 |mkdir||
 |mknodtest||
