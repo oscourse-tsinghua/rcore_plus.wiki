@@ -41,7 +41,7 @@
 | **SYS_PWRITE**     | file       | ⚠️          |                     |
 | **SYS_PIPE2**      | file       | ❌          | impl INode for PIPE |
 | **SYS_MMAP**       | mem        | ❌❗️         | 已经实现了用于malloc的匿名映射 |
-| **SYS_MUNMAP**     | mem        | ❌❗️         |                     |
+| **SYS_MUNMAP**     | mem        | 🔰         | 未考虑传入的参数仅为映射的一部分的情况                  |
 | **SYS_GETPID**     | proc       | ✅          |                     |
 | **SYS_GETPPID**    | proc       | ⚠️          |                     |
 | **SYS_FORK**       | proc       | ⚠️          | Biscuit中与sys_clone合一，这部分尚未实现 |
