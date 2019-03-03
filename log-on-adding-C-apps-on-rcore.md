@@ -3,6 +3,9 @@
  - middle term: porting musl, rust std on x86-64/aarch64/rv32/64
  - short term: porting litc and some C apps on x86-64
 
+## 2019.03.02
+ - cjj: Implement `sys_getcwd`, `sys_munmap` and `sys_time`.
+
 ## 2019.02.27
 
 ### wrj: How does Biscuit implement TLS
