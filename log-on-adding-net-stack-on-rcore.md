@@ -10,7 +10,11 @@
     * `nc -u 10.0.0.2 6969`
     * in vm, try `busybox pscan 10.0.0.1`
 
+## 2019.03.03
+ cjj: implement raw socket for `ping4`.
 
+## 2019.03.01
+ cjj: specialise `sys_close` for socket.
 
 ## 2019.02.28
  cjj: implement syscalls `connect` and `write`.
