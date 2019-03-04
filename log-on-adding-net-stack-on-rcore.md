@@ -11,6 +11,10 @@
     * `curl http://10.0.0.2`
     * `nc -u 10.0.0.2 6969`
     * in vm, try `busybox pscan 10.0.0.1` and `busybox ping -c1 10.0.0.1`.
+    * start a tftp server in host, create a file called `test`, and try `busybox tftp -l test -g 10.0.0.1` in vm.
+
+## 2019.03.05
+ - cjj: implement support for udp sockets, and tftp is working now. the panic comes from fs.
 
 ## 2019.03.04
  - cjj: implement blocking `connect`, `read` and `recvfrom` calls using MSI interrupt and Condvar.
