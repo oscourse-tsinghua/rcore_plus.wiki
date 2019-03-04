@@ -3,7 +3,7 @@
  - middle term: porting musl, rust std on x86-64/aarch64/rv32/64
  - short term: porting litc and some C apps on x86-64
 
-## 2029.03.04
+## 2019.03.04
 ### jyk:
  - Try to run rust std with musl on aarch64, panic at `sys_mmap`. Because the high 16 bits of user virtual address need to be `1`, but `sys_mmap` doesn't consider.
  - I think it's better to put kernel in the top VA range and put user programs in the bottom VA range. Need to rewrite bootloader.
