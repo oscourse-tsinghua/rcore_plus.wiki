@@ -61,11 +61,11 @@
 | **SYS_SETRLMT**    | resource   | ❌❗️         |                     |
 | **SYS_GETRUSG**    | resource   | ❌          |                     |
 | **SYS_INFO**       | resource   | ❌          |                     |
-| **SYS_SOCKET**     | socket     | 🔰          | 需补充udp，修复raw以支持ping |
-| **SYS_CONNECT**    | socket     | 🔰          | 需补充udp            |
+| **SYS_SOCKET**     | socket     | ✅          |                     | 
+| **SYS_CONNECT**    | socket     | 🔰          | 需完整实现udp          |
 | **SYS_ACCEPT**     | socket     | ❌‼️         |                     |
-| **SYS_SENDTO**     | socket     | ❌‼️         |                     |
-| **SYS_RECVFROM**   | socket     | ❌‼️         |                     |
+| **SYS_SENDTO**     | socket     | 🔰          |                     |
+| **SYS_RECVFROM**   | socket     | 🔰          |                     |
 | **SYS_SOCKPAIR**   | socket     | ❌‼️         |                     |
 | **SYS_SHUTDOWN**   | socket     | ❌‼️         |                     |
 | **SYS_BIND**       | socket     | ❌‼️         |                     |
