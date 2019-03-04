@@ -2,6 +2,8 @@
  - long term: a parallel tcpip stack (like zygos/IX/mTCP)
  - short term: a tcpip stack support real NICs and apps.
 
+![Topology](https://github.com/jiegec/blog-source/raw/master/assets/topo.png)
+
 ## how to test
  - `make runnet arch=x86_64`, add an ip to the newly created TAP interface e.g. `ip a add 10.0.0.1/24 dev tap0`, then you may try:
     * `arping -I tap0`
