@@ -75,7 +75,7 @@
 | **SYS_GETSOCKOPT** | socket     | ❌‼️         |                     |
 | **SYS_SETSOCKOPT** | socket     | ❌‼️         |                     |
 | **SYS_FUTEX**      | sync       | ❌❗️         |                     |
-| **SYS_GETTOD**     | time        | 🔰          |                     |
+| **SYS_GETTOD**     | time        | ✅          |                     |
 | **SYS_REBOOT**     | sys        | ❌❗️         |                     |
 | **SYS_PROF**       |            | ❌‼️         | ?                   |
 | **SYS_THREXIT**    |            | ❌‼️         | ?                   |
