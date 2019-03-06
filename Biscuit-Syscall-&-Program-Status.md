@@ -20,7 +20,7 @@
 | **SYS_STAT**       | file       | 🔰          | handle symlink           |
 | **SYS_FSTAT**      | file       | 🔰          | handle symlink           |
 | **SYS_LSTAT**      | file       | ✅          |            |
-| **SYS_POLL**       | file       | ❌❗️         | 需为fs引入事件机制  |
+| **SYS_POLL**       | file       | 🐞          | 只实现了 stdin 与 tcp  |
 | **SYS_LSEEK**      | file       | ✅          |                     |
 | **SYS_FCNTL**      | file       | ❌❗️         |                     |
 | **SYS_FSYNC**      | file       | ✅          |                     |
@@ -62,14 +62,14 @@
 | **SYS_GETRUSG**    | resource   | ❌          |                     |
 | **SYS_INFO**       | resource   | ❌          |                     |
 | **SYS_SOCKET**     | socket     | ✅          |                     |
-| **SYS_CONNECT**    | socket     | 🔰          | 需完整实现udp          |
-| **SYS_ACCEPT**     | socket     | ❌‼️         |                     |
-| **SYS_SENDTO**     | socket     | 🔰          |                     |
-| **SYS_RECVFROM**   | socket     | 🔰          |                     |
+| **SYS_CONNECT**    | socket     | ✅          |                     |
+| **SYS_ACCEPT**     | socket     | ✅          |                     |
+| **SYS_SENDTO**     | socket     | ✅          |                     |
+| **SYS_RECVFROM**   | socket     | ✅          |                     |
 | **SYS_SOCKPAIR**   | socket     | ❌‼️         |                     |
 | **SYS_SHUTDOWN**   | socket     | ❌‼️         |                     |
-| **SYS_BIND**       | socket     | ❌‼️         |                     |
-| **SYS_LISTEN**     | socket     | ❌‼️         |                     |
+| **SYS_BIND**       | socket     | ✅          |                     |
+| **SYS_LISTEN**     | socket     | ✅         |                     |
 | **SYS_RECVMSG**    | socket     | ❌‼️         |                     |
 | **SYS_SENDMSG**    | socket     | ❌‼️         |                     |
 | **SYS_GETSOCKOPT** | socket     | ❌‼️         |                     |
