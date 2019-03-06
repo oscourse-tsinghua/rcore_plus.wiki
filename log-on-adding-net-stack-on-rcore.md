@@ -13,6 +13,9 @@
     * in vm, try `busybox pscan 10.0.0.1` and `busybox ping -c1 10.0.0.1`.
     * start a tftp server in host, create a file called `test`, and try `busybox tftp -l test -g 10.0.0.1` in vm.
 
+## 2019.03.06
+ - cjj: implement support for `sys_bind`, `sys_connect`, `sys_listen` and `sys_accept`.
+
 ## 2019.03.05
  - cjj: implement support for udp sockets, and tftp is working now. the panic comes from fs.
 
