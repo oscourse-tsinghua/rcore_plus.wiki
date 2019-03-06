@@ -83,7 +83,14 @@
 | **SYS_EXIT_GROUP**    | proc       | 🔰         | 同sys_exit，未考虑多线程 |
 | **SYS_TIME**    | time       | ✅         | |
 
+## Hardware Related
+|   **module**       |  **status** | **note**            |
+| ------------------ | ---------- | ------------------- |
+|   82599 driver       | ❌‼️         |                     |
+|  E1000 driver      | ✅          |                     |
+
 ## Program
+
 |program|status|
 |-------|------|
 |bimage||
