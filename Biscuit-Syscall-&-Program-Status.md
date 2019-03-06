@@ -7,7 +7,7 @@
 |🔰| 基本实现 差参数 |
 |⚠️| 尚未实现 但只差接口 内部功能已经实现 |
 |❌| 未实现 但很容易 |
-|❌❗️| 未实现 有一定工作量 | 
+|❌❗️| 未实现 有一定工作量 |
 |❌‼️| 未实现 需要重构/从头实现整个模块 |
 |✖️| 暂时无需实现 |
 
@@ -61,7 +61,7 @@
 | **SYS_SETRLMT**    | resource   | ❌❗️         |                     |
 | **SYS_GETRUSG**    | resource   | ❌          |                     |
 | **SYS_INFO**       | resource   | ❌          |                     |
-| **SYS_SOCKET**     | socket     | ✅          |                     | 
+| **SYS_SOCKET**     | socket     | ✅          |                     |
 | **SYS_CONNECT**    | socket     | 🔰          | 需完整实现udp          |
 | **SYS_ACCEPT**     | socket     | ❌‼️         |                     |
 | **SYS_SENDTO**     | socket     | 🔰          |                     |
@@ -149,3 +149,5 @@
 |uname|✅|
 |unlink|✅|
 |usertests||
+|nginx| ❌❗️ |
+|redis| ❌❗️ |
