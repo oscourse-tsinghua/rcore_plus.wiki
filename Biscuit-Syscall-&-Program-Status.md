@@ -104,20 +104,20 @@
 |cksum|✅||
 |cls|✅||
 |conio|✅||
-|ebizzy||差 mprotect|
+|ebizzy||差 clone|
 |echo|✅||
 |fault|✅||
 |fault2||死锁|
 |fcgi|✅|需要对源码改动，原用于配合 fweb|
 |fork|✅|
-|fsbigwrite|||
-|fscreat|||
-|fsfree|||
-|fslink|||
-|fsmkdir|||
-|fstest|||
-|fsunlink|||
-|fswrite|||
+|fsbigwrite||文件系统问题|
+|fscreat||文件系统问题|
+|fsfree||文件系统问题|
+|fslink||文件系统问题|
+|fsmkdir||文件系统问题|
+|fstest||文件系统问题|
+|fsunlink||文件系统问题|
+|fswrite||文件系统问题|
 |fweb|❌| 使用了 biscuit 专用 syscall |
 |getpid|✅||
 |goodcit|❌|缺少额外的文件|
@@ -127,13 +127,13 @@
 |init|❌| mknod 不支持 |
 |kill|❌| wait4实现不完整 |
 |killtest|✅||
-|largefile|||
+|largefile||文件系统问题|
 |less|✅||
 |lnc||需要修改代码|
 |ls|✅||
 |lsh|❌| 使用了 biscuit 专用 syscall |
 |mkdir|✅||
-|mknodtest|||
+|mknodtest||未实现 mknod|
 |mmapbench|✅||
 |mmaptest|✅||
 |mv|✅||
@@ -147,14 +147,14 @@
 |sleep|||
 |smallfile|||
 |sockettest|||
-|stress|||
-|sync|||
+|stress||sys_mmap不完整|
+|sync||缺少 sys_sync|
 |thtests|❌| 使用了 biscuit 专用 syscall |
 |time|❌| 使用了 biscuit 专用 syscall |
 |touch|✅||
 |true|✅||
 |uname|✅||
 |unlink|✅||
-|usertests|||
+|usertests||文件系统问题|
 |nginx| ❌❗️ ||
 |redis| ❌❗️ ||
