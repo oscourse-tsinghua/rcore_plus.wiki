@@ -4,8 +4,7 @@
 |-|-|
 |✅| 完全实现 |
 |🐞| 基本实现 有Bug |
-|🔰| 基本实现 差参数 |
-|⚠️| 尚未实现 但只差接口 内部功能已经实现 |
+|⚠️| 部分实现 |
 |❌| 未实现 但很容易 |
 |❌❗️| 未实现 有一定工作量 |
 |❌‼️| 未实现 需要重构/从头实现整个模块 |
@@ -17,8 +16,8 @@
 | **SYS_WRITE**      | file       | ✅          |                     |
 | **SYS_OPEN**       | file       | ✅          |                     |
 | **SYS_CLOSE**      | file       | ✅          |                     |
-| **SYS_STAT**       | file       | 🔰          | handle symlink           |
-| **SYS_FSTAT**      | file       | 🔰          | handle symli        |
+| **SYS_STAT**       | file       | ⚠️          | handle symlink        |
+| **SYS_FSTAT**      | file       | ⚠️          | handle symlink        |
 | **SYS_LSTAT**      | file       | ✅          |                     |
 | **SYS_POLL**       | file       | 🐞          | 只实现了 stdin 与 tcp  |
 | **SYS_LSEEK**      | file       | ✅          |                     |
@@ -38,23 +37,24 @@
 | **SYS_WRITEV**     | file       | ✅          |                     |
 | **SYS_ACCESS**     | file       | ❌          |                     |
 | **SYS_DUP2**       | file       | ✅          |                     |
-| **SYS_MKNOD**      | file       | ⚠️          |                     |
-| **SYS_SYNC**       | file       | ⚠️          |                     |
-| **SYS_PREAD**      | file       | ⚠️          |                     |
-| **SYS_PWRITE**     | file       | ⚠️          |                     |
+| **SYS_MKNOD**      | file       | ❌          |                     |
+| **SYS_SYNC**       | file       | ❌          |                     |
+| **SYS_PREAD**      | file       | ❌          |                     |
+| **SYS_PWRITE**     | file       | ❌          |                     |
 | **SYS_PIPE2**      | file       | ✅          |                    |
-| **SYS_MMAP**       | mem        | ❌❗️         | 已经实现了用于malloc的匿名映射 |
-| **SYS_MUNMAP**     | mem        | 🔰         | 未考虑传入的参数仅为映射的一部分的情况                  |
+| **SYS_MMAP**       | mem        | ⚠️         | 仅实现了用于malloc的匿名映射 |
+| **SYS_MUNMAP**     | mem        | ⚠️         | 未考虑传入的参数仅为映射的一部分的情况                  |
 | **SYS_GETPID**     | proc       | ✅          |                     |
 | **SYS_GETPPID**    | proc       | ✅          |                     |
 | **SYS_CLONE**       | proc       | ❌❗️          | Biscuit中与sys_fork合一 |
 | **SYS_FORK**       | proc       | ✅          |                     |
+| **SYS_VFORK**       | proc       | ⚠️          | =fork                    |
 | **SYS_EXECV**      | proc       | ✅          |                     |
 | **SYS_EXIT**       | proc       | ✅          |                     |
-| **SYS_WAIT4**     | proc       | 🔰          | 还是以前的waitpid |
-| **SYS_GETTID**     | proc       | ⚠️          |                     |
-| **SYS_NANOSLEEP**  | proc       | 🔰          | 还是以前的sleep            |
-| **SYS_KILL**       | proc       | 🔰          | 差signal参数        |
+| **SYS_WAIT4**     | proc       | ⚠️          | 还是以前的waitpid |
+| **SYS_GETTID**     | proc       | ⚠️          | 返回pid                    |
+| **SYS_NANOSLEEP**  | proc       | ⚠️          | 还是以前的sleep            |
+| **SYS_KILL**       | proc       | ⚠️          | 差signal参数        |
 | **SYS_SIGACT**     | proc       | ✖️         | Biscuit未实现signal          |
 | **SYS_PAUSE**      | proc       | ✖️         | Biscuit未实现signal          |
 | **SYS_GETRLMT**    | resource   | ❌          |                     |
@@ -79,8 +79,8 @@
 | **SYS_REBOOT**     | sys        | ❌❗️         |                     |
 | **SYS_PROF**       |            | ❌‼️         | ?                   |
 | **SYS_THREXIT**    |            | ❌‼️         | ?                   |
-| **SYS_ARCH_PRCTL**    |            | 🔰         | 支持set fsbase |
-| **SYS_EXIT_GROUP**    | proc       | 🔰         | 同sys_exit，未考虑多线程 |
+| **SYS_ARCH_PRCTL**    |            | ⚠️         | 仅支持set fsbase |
+| **SYS_EXIT_GROUP**    | proc       | ⚠️         | 同sys_exit，未考虑多线程 |
 | **SYS_TIME**    | time       | ✅         | |
 
 ## Hardware Related
