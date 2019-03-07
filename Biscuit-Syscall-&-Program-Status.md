@@ -93,7 +93,7 @@
 
 |program|status|description|
 |-------|------|-----------|
-|bimage|||
+|bimage|❌| 缺少额外的文件 |
 |bmgc|❌| 使用了 biscuit 专用 syscall |
 |bmgc2|❌| 使用了 biscuit 专用 syscall |
 |bmopen|✅||
@@ -103,13 +103,13 @@
 |cat|✅||
 |cksum|✅||
 |cls|✅||
-|conio|✅| 键盘输入 0x0d 但逻辑判断 0xa|
+|conio|✅||
 |ebizzy||差 mprotect|
 |echo|✅||
 |fault|✅||
 |fault2||死锁|
 |fcgi|✅|需要对源码改动，原用于配合 fweb|
-|fork|||
+|fork|✅|
 |fsbigwrite|||
 |fscreat|||
 |fsfree|||
@@ -124,9 +124,9 @@
 |halp|❌|使用了 mmx|
 |head|✅||
 |hello|✅||
-|init|||
-|kill|✅||
-|killtest|||
+|init|❌| mknod 不支持 |
+|kill|❌| wait4实现不完整 |
+|killtest|✅||
 |largefile|||
 |less|✅||
 |lnc||需要修改代码|
