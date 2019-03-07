@@ -15,11 +15,11 @@
 | ------------------ | ---------- | ---------- | ------------------- |
 | **SYS_READ**       | file       | ✅          |                     |
 | **SYS_WRITE**      | file       | ✅          |                     |
-| **SYS_OPEN**       | file       | ✅          |             |
+| **SYS_OPEN**       | file       | ✅          |                     |
 | **SYS_CLOSE**      | file       | ✅          |                     |
 | **SYS_STAT**       | file       | 🔰          | handle symlink           |
-| **SYS_FSTAT**      | file       | 🔰          | handle symlink           |
-| **SYS_LSTAT**      | file       | ✅          |            |
+| **SYS_FSTAT**      | file       | 🔰          | handle symli        |
+| **SYS_LSTAT**      | file       | ✅          |                     |
 | **SYS_POLL**       | file       | 🐞          | 只实现了 stdin 与 tcp  |
 | **SYS_LSEEK**      | file       | ✅          |                     |
 | **SYS_FCNTL**      | file       | ❌❗️         |                     |
@@ -27,7 +27,7 @@
 | **SYS_FDATASYNC**  | file       | ✅          |                     |
 | **SYS_TRUNC**      | file       | ✅          |                     |
 | **SYS_FTRUNC**     | file       | ✅          |                     |
-| **SYS_GETDENT64**     | file       | ✅          |                     |
+| **SYS_GETDENT64**  | file       | ✅          |                     |
 | **SYS_GETCWD**     | file       | ✅          |                     |
 | **SYS_CHDIR**      | file       | ✅          |                     |
 | **SYS_RENAME**     | file       | 🐞          |                     |
@@ -42,7 +42,7 @@
 | **SYS_SYNC**       | file       | ⚠️          |                     |
 | **SYS_PREAD**      | file       | ⚠️          |                     |
 | **SYS_PWRITE**     | file       | ⚠️          |                     |
-| **SYS_PIPE2**      | file       | ❌          | impl INode for PIPE |
+| **SYS_PIPE2**      | file       | ✅          |                    |
 | **SYS_MMAP**       | mem        | ❌❗️         | 已经实现了用于malloc的匿名映射 |
 | **SYS_MUNMAP**     | mem        | 🔰         | 未考虑传入的参数仅为映射的一部分的情况                  |
 | **SYS_GETPID**     | proc       | ✅          |                     |
@@ -67,7 +67,7 @@
 | **SYS_SENDTO**     | socket     | ✅          |                     |
 | **SYS_RECVFROM**   | socket     | ✅          |                     |
 | **SYS_SOCKPAIR**   | socket     | ❌‼️         |                     |
-| **SYS_SHUTDOWN**   | socket     | ❌‼️         |                     |
+| **SYS_SHUTDOWN**   | socket     | ✅          |                     |
 | **SYS_BIND**       | socket     | ✅          |                     |
 | **SYS_LISTEN**     | socket     | ✅         |                     |
 | **SYS_RECVMSG**    | socket     | ❌‼️         |                     |
