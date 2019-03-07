@@ -91,70 +91,70 @@
 
 ## Program
 
-|program|status|
-|-------|------|
-|bimage||
-|bmgc||
-|bmgc2||
-|bmopen||
-|bmread||
-|bmsmallfile||
-|bmwrite||
-|cat|✅|
-|cksum|✅|
-|cls|✅|
-|conio||
-|ebizzy||
-|echo|✅|
-|fault|✅|
-|fault2||
-|fcgi||
-|fork||
-|fsbigwrite||
-|fscreat||
-|fsfree||
-|fslink||
-|fsmkdir||
-|fstest||
-|fsunlink||
-|fswrite||
-|fweb||
-|getpid|✅|
-|goodcit||
-|halp||
-|head|✅|
-|hello|✅|
-|init||
-|kill||
-|killtest||
-|largefile||
-|less||
-|lnc||
-|ls|✅|
-|lsh||
-|mkdir|✅|
-|mknodtest||
-|mmapbench||
-|mmaptest||
-|mv||
-|pipetest||
-|pthtests||
-|pwd|✅|
-|reboot||
-|rmtree||
-|rshd||
-|sfork||
-|sleep||
-|smallfile||
-|sockettest||
-|stress||
-|sync||
-|thtests||
-|time||
-|touch|✅|
-|true|✅|
-|uname|✅|
-|unlink|✅|
-|usertests||
-|nginx| ❌❗️ |
-|redis| ❌❗️ |
+|program|status|description|
+|-------|------|-----------|
+|bimage|||
+|bmgc|❌| 使用了 biscuit 专用 syscall |
+|bmgc2|❌| 使用了 biscuit 专用 syscall |
+|bmopen|✅||
+|bmread|✅||
+|bmsmallfile|✅||
+|bmwrite|✅||
+|cat|✅||
+|cksum|✅||
+|cls|✅||
+|conio|✅| 键盘输入 0x0d 但逻辑判断 0xa|
+|ebizzy||差 mprotect|
+|echo|✅||
+|fault|✅||
+|fault2||死锁|
+|fcgi|✅|需要对源码改动，原用于配合 fweb|
+|fork|||
+|fsbigwrite|||
+|fscreat|||
+|fsfree|||
+|fslink|||
+|fsmkdir|||
+|fstest|||
+|fsunlink|||
+|fswrite|||
+|fweb|❌| 使用了 biscuit 专用 syscall |
+|getpid|✅||
+|goodcit|❌|缺少额外的文件|
+|halp|❌|使用了 mmx|
+|head|✅||
+|hello|✅||
+|init|||
+|kill|✅||
+|killtest|||
+|largefile|||
+|less|✅||
+|lnc||需要修改代码|
+|ls|✅||
+|lsh|❌| 使用了 biscuit 专用 syscall |
+|mkdir|✅||
+|mknodtest|||
+|mmapbench|✅||
+|mmaptest|✅||
+|mv|✅||
+|pipetest|||
+|pthtests|||
+|pwd|✅||
+|reboot|||
+|rmtree|||
+|rshd|||
+|sfork|❌| 使用了 biscuit 专用 syscall |
+|sleep|||
+|smallfile|||
+|sockettest|||
+|stress|||
+|sync|||
+|thtests|❌| 使用了 biscuit 专用 syscall |
+|time|❌| 使用了 biscuit 专用 syscall |
+|touch|✅||
+|true|✅||
+|uname|✅||
+|unlink|✅||
+|usertests|||
+|nginx| ❌❗️ ||
+|redis| ❌❗️ ||
