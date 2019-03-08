@@ -3,6 +3,9 @@
  - middle term: porting musl, rust std on x86-64/aarch64/rv32/64
  - short term: porting litc and some C apps on x86-64
 
+## 2019.03.08
+ - cjj: nginx is working.
+
 ## 2019.03.07
  - cjj: Use musl to build biscuit programs(except a few using biscuit-only syscalls). Add many missing things, and a large number of biscuit programs can run now, the rest usually mostly having problems in fs and memory.
 
