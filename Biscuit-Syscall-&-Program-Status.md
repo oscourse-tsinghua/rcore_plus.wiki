@@ -29,7 +29,7 @@
 | **SYS_GETDENT64**  | file       | ✅          |                     |
 | **SYS_GETCWD**     | file       | ✅          |                     |
 | **SYS_CHDIR**      | file       | ✅          |                     |
-| **SYS_RENAME**     | file       | 🐞          |                     |
+| **SYS_RENAME**     | file       | ✅          |                     |
 | **SYS_MKDIR**      | file       | ✅          |                     |
 | **SYS_LINK**       | file       | ✅          |                     |
 | **SYS_UNLINK**     | file       | ✅          |                     |
@@ -110,14 +110,14 @@
 |fault2||死锁|
 |fcgi|✅|需要对源码改动，原用于配合 fweb|
 |fork|✅|
-|fsbigwrite||文件系统问题|
-|fscreat||文件系统问题|
-|fsfree||文件系统问题|
-|fslink||文件系统问题|
-|fsmkdir||文件系统问题|
-|fstest||文件系统问题|
-|fsunlink||文件系统问题|
-|fswrite||文件系统问题|
+|fsbigwrite|❌|文件系统问题|
+|fscreat|✅||
+|fsfree|✅||
+|fslink|✅||
+|fsmkdir|✅||
+|fstest|✅||
+|fsunlink|✅||
+|fswrite|❌|并发访问有bug|
 |fweb|❌| 使用了 biscuit 专用 syscall |
 |getpid|✅||
 |goodcit|❌|缺少额外的文件|
