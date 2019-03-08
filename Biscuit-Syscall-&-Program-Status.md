@@ -156,5 +156,5 @@
 |uname|✅||
 |unlink|✅||
 |usertests||文件系统问题|
-|nginx| ❌❗️ ||
+|nginx| 🐞 ||
 |redis| ❌❗️ ||
