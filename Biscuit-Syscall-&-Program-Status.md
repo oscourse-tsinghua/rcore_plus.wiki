@@ -121,7 +121,7 @@
 |fweb|❌| 使用了 biscuit 专用 syscall |
 |getpid|✅||
 |goodcit|❌|缺少额外的文件|
-|halp|❌|使用了 mmx|
+|halp|❌|需要 bmgc|
 |head|✅||
 |hello|✅||
 |init|❌| mknod 不支持 |
