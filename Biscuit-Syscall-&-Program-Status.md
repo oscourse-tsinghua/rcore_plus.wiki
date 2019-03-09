@@ -39,21 +39,21 @@
 | **SYS_DUP2**       | file       | ✅          |                     |
 | **SYS_MKNOD**      | file       | ❌          |                     |
 | **SYS_SYNC**       | file       | ❌          |                     |
-| **SYS_PREAD**      | file       | ❌          |                     |
-| **SYS_PWRITE**     | file       | ❌          |                     |
+| **SYS_PREAD**      | file       | ✅          |                     |
+| **SYS_PWRITE**     | file       | ✅          |                     |
 | **SYS_PIPE2**      | file       | ✅          |                    |
 | **SYS_MMAP**       | mem        | ⚠️         | 仅实现了用于malloc的匿名映射 |
 | **SYS_MUNMAP**     | mem        | ⚠️         | 未考虑传入的参数仅为映射的一部分的情况                  |
 | **SYS_GETPID**     | proc       | ✅          |                     |
 | **SYS_GETPPID**    | proc       | ✅          |                     |
-| **SYS_CLONE**       | proc       | ❌❗️          | Biscuit中与sys_fork合一 |
+| **SYS_CLONE**       | proc       | ⚠️          | 基本支持了musl pthread_create |
 | **SYS_FORK**       | proc       | ✅          |                     |
 | **SYS_VFORK**       | proc       | ⚠️          | =fork                    |
 | **SYS_EXECV**      | proc       | ✅          |                     |
 | **SYS_EXIT**       | proc       | ✅          |                     |
 | **SYS_WAIT4**     | proc       | ⚠️          | 还是以前的waitpid |
-| **SYS_GETTID**     | proc       | ⚠️          | 返回pid                    |
-| **SYS_NANOSLEEP**  | proc       | ⚠️          | 还是以前的sleep            |
+| **SYS_GETTID**     | proc       | ✅          |                     |
+| **SYS_NANOSLEEP**  | proc       | ✅          |                     |
 | **SYS_KILL**       | proc       | ⚠️          | 差signal参数        |
 | **SYS_SIGACT**     | proc       | ✖️         | Biscuit未实现signal          |
 | **SYS_PAUSE**      | proc       | ✖️         | Biscuit未实现signal          |
@@ -74,7 +74,7 @@
 | **SYS_SENDMSG**    | socket     | ❌‼️         |                     |
 | **SYS_GETSOCKOPT** | socket     | ❌‼️         |                     |
 | **SYS_SETSOCKOPT** | socket     | ❌‼️         |                     |
-| **SYS_FUTEX**      | sync       | ❌❗️         |                     |
+| **SYS_FUTEX**      | sync       | ⚠️         | 支持wait和wake                    |
 | **SYS_GETTOD**     | time        | ✅          |                     |
 | **SYS_REBOOT**     | sys        | ❌❗️         |                     |
 | **SYS_PROF**       |            | ❌‼️         | ?                   |
@@ -138,7 +138,7 @@
 |mmaptest|✅||
 |mv|✅||
 |pipetest|||
-|pthtests|||
+|pthtests|🐞|fork有问题|
 |pwd|✅||
 |reboot|||
 |rmtree|||
