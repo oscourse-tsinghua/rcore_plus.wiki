@@ -3,6 +3,9 @@
  - middle term: USB/BLOCK/GPU ...drvs
  - shot term: real NIC driver(82599), virt NIC E1000
 
+## 2019.03.14
+ - cjj: ixgbe basic network is partially working.
+
 ## 2019.03.13
  - cjj: got machine up and running with pci passthru to qemu. tip: use `ethtool -d iface`.
 
