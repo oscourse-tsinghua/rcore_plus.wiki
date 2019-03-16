@@ -10,7 +10,7 @@ all tested using `make runnet mode=release`.
 
 |arch|environ|rcore -> linux|linux -> rcore|
 |-|-|-|-|
-|x86_64|pci ixgbe passthru|1.24Gb/s|N/A|
+|x86_64|pci ixgbe passthru|1.24Gb/s|308Mb/s|
 |x86_64|qemu e1000e emulation|150Mb/s|untested|
 
 ## how to test
