@@ -4,6 +4,15 @@
 
 ![Topology](https://github.com/jiegec/blog-source/raw/master/assets/topo.png)
 
+## network speed test
+
+all tested using `make runnet mode=release`.
+
+|arch|environ|rcore -> linux|linux -> rcore|
+|-|-|-|-|
+|x86_64|pci ixgbe passthru|1.24Gb/s|N/A|
+|x86_64|qemu e1000e emulation|150Mb/s|untested|
+
 ## how to test
  - `make runnet arch=x86_64`, add an ip to the newly created TAP interface e.g. `ip a add 10.0.0.1/24 dev tap0`, then you may try:
     * `arping -I tap0`
