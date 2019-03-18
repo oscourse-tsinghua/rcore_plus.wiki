@@ -3,6 +3,9 @@
  - middle term: USB/BLOCK/GPU ...drvs
  - shot term: real NIC driver(82599), virt NIC E1000
 
+## 2019.03.18
+ - cjj: ixgbe is up in PC.
+
 ## 2019.03.16
  - cjj: with help of Yisong, Wang, fixed the problem in ixgbe driver.
 
