@@ -3,6 +3,9 @@
  - middle term: porting musl, rust std on x86-64/aarch64/rv32/64
  - short term: porting litc and some C apps on x86-64
 
+## 2019.03.17
+ - jyk: `busybox ls` passed on aarch64.
+
 ## 2019.03.09
  - wrj: Implement multithread: `sys_clone`, `sys_futex`.
 
