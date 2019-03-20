@@ -31,6 +31,7 @@
 | **SYS_CHDIR**      | file       | ✅          |                     |
 | **SYS_RENAME**     | file       | ✅          |                     |
 | **SYS_MKDIR**      | file       | ✅          |                     |
+| **SYS_RMDIR**      | file       | ✅          |                     |
 | **SYS_LINK**       | file       | ✅          |                     |
 | **SYS_UNLINK**     | file       | ✅          |                     |
 | **SYS_READV**      | file       | ✅          |                     |
@@ -38,7 +39,7 @@
 | **SYS_ACCESS**     | file       | ❌          |                     |
 | **SYS_DUP2**       | file       | ✅          |                     |
 | **SYS_MKNOD**      | file       | ❌          |                     |
-| **SYS_SYNC**       | file       | ❌          |                     |
+| **SYS_SYNC**       | file       | ✅          |                     |
 | **SYS_PREAD**      | file       | ✅          |                     |
 | **SYS_PWRITE**     | file       | ✅          |                     |
 | **SYS_PIPE2**      | file       | ✅          |                    |
