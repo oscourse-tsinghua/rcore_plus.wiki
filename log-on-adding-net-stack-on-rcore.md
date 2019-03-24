@@ -59,3 +59,12 @@ all tested using `make runnet mode=release`.
 ## before 2019.02.19
  - cjj: ported smoltcp on rcore
  - cjj: added virtio net deivce driver on rcore
+
+## related project
+- https://github.com/m-labs/smoltcp
+- https://github.com/F-Stack/f-stack
+- https://github.com/mtcp-stack/mtcp
+- https://github.com/saminiir/level-ip
+- https://github.com/tass-belgium/picotcp
+- https://github.com/chobits/tapip
+- https://github.com/jvns/teeceepee
