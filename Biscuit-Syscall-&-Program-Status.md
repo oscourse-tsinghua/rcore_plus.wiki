@@ -16,8 +16,8 @@
 | **SYS_WRITE**      | file       | ✅          |                     |
 | **SYS_OPEN**       | file       | ✅          |                     |
 | **SYS_CLOSE**      | file       | ✅          |                     |
-| **SYS_STAT**       | file       | ⚠️          | handle symlink        |
-| **SYS_FSTAT**      | file       | ⚠️          | handle symlink        |
+| **SYS_STAT**       | file       | ✅          | handle symlink        |
+| **SYS_FSTAT**      | file       | ✅          | handle symlink        |
 | **SYS_LSTAT**      | file       | ✅          |                     |
 | **SYS_POLL**       | file       | 🐞          | 只实现了 stdin 与 tcp  |
 | **SYS_LSEEK**      | file       | ✅          |                     |
@@ -43,23 +43,23 @@
 | **SYS_PREAD**      | file       | ✅          |                     |
 | **SYS_PWRITE**     | file       | ✅          |                     |
 | **SYS_PIPE2**      | file       | ✅          |                    |
-| **SYS_MMAP**       | mem        | ⚠️         | 仅实现了用于malloc的匿名映射 |
-| **SYS_MUNMAP**     | mem        | ⚠️         | 未考虑传入的参数仅为映射的一部分的情况                  |
+| **SYS_MMAP**       | mem        | ⚠️          | 仅实现了用于malloc的匿名映射 |
+| **SYS_MUNMAP**     | mem        | ⚠️          | 未考虑传入的参数仅为映射的一部分的情况                  |
 | **SYS_GETPID**     | proc       | ✅          |                     |
 | **SYS_GETPPID**    | proc       | ✅          |                     |
-| **SYS_CLONE**       | proc       | ⚠️          | 基本支持了musl pthread_create |
+| **SYS_CLONE**      | proc       | ⚠️          | 基本支持了musl pthread_create |
 | **SYS_FORK**       | proc       | ✅          |                     |
-| **SYS_VFORK**       | proc       | ⚠️          | =fork                    |
+| **SYS_VFORK**      | proc       | ⚠️          | =fork                    |
 | **SYS_EXECV**      | proc       | ✅          |                     |
 | **SYS_EXIT**       | proc       | ✅          |                     |
-| **SYS_WAIT4**     | proc       | ⚠️          | 还是以前的waitpid |
+| **SYS_WAIT4**      | proc       | ✅          |                     |
 | **SYS_GETTID**     | proc       | ✅          |                     |
 | **SYS_NANOSLEEP**  | proc       | ✅          |                     |
 | **SYS_KILL**       | proc       | ⚠️          | 差signal参数        |
-| **SYS_SIGACT**     | proc       | ✖️         | Biscuit未实现signal          |
-| **SYS_PAUSE**      | proc       | ✖️         | Biscuit未实现signal          |
+| **SYS_SIGACT**     | proc       | ✖️          | Biscuit未实现signal          |
+| **SYS_PAUSE**      | proc       | ✖️          | Biscuit未实现signal          |
 | **SYS_GETRLMT**    | resource   | ❌          |                     |
-| **SYS_SETRLMT**    | resource   | ❌❗️         |                     |
+| **SYS_SETRLMT**    | resource   | ❌❗️        |                     |
 | **SYS_GETRUSG**    | resource   | ❌          |                     |
 | **SYS_INFO**       | resource   | ❌          |                     |
 | **SYS_SOCKET**     | socket     | ✅          |                     |
@@ -67,22 +67,20 @@
 | **SYS_ACCEPT**     | socket     | ✅          |                     |
 | **SYS_SENDTO**     | socket     | ✅          |                     |
 | **SYS_RECVFROM**   | socket     | ✅          |                     |
-| **SYS_SOCKPAIR**   | socket     | ❌‼️         |                     |
+| **SYS_SOCKPAIR**   | socket     | ❌          |                     |
 | **SYS_SHUTDOWN**   | socket     | ✅          |                     |
 | **SYS_BIND**       | socket     | ✅          |                     |
-| **SYS_LISTEN**     | socket     | ✅         |                     |
-| **SYS_RECVMSG**    | socket     | ❌‼️         |                     |
-| **SYS_SENDMSG**    | socket     | ❌‼️         |                     |
-| **SYS_GETSOCKOPT** | socket     | ❌‼️         |                     |
-| **SYS_SETSOCKOPT** | socket     | ❌‼️         |                     |
-| **SYS_FUTEX**      | sync       | ⚠️         | 支持wait和wake                    |
-| **SYS_GETTOD**     | time        | ✅          |                     |
-| **SYS_REBOOT**     | sys        | ❌❗️         |                     |
-| **SYS_PROF**       |            | ❌‼️         | ?                   |
-| **SYS_THREXIT**    |            | ❌‼️         | ?                   |
-| **SYS_ARCH_PRCTL**    |            | ⚠️         | 仅支持set fsbase |
-| **SYS_EXIT_GROUP**    | proc       | ⚠️         | 同sys_exit，未考虑多线程 |
-| **SYS_TIME**    | time       | ✅         | |
+| **SYS_LISTEN**     | socket     | ✅          |                     |
+| **SYS_RECVMSG**    | socket     | ❌          |                     |
+| **SYS_SENDMSG**    | socket     | ❌          |                     |
+| **SYS_GETSOCKOPT** | socket     | ⚠️          |                     |
+| **SYS_SETSOCKOPT** | socket     | ❌          |                     |
+| **SYS_FUTEX**      | sync       | ⚠️          | 支持wait和wake                    |
+| **SYS_GETTOD**     | time       | ✅          |                     |
+| **SYS_REBOOT**     | sys        | ⚠️          |                     |
+| **SYS_ARCH_PRCTL** |            | ⚠️          | 仅支持set fsbase |
+| **SYS_EXIT_GROUP** | proc       | ⚠️          | 同sys_exit，未考虑多线程 |
+| **SYS_TIME**       | time       | ✅          |                     |
 
 ## Hardware Related
 |   **module**       |  **status** | **note**            |
