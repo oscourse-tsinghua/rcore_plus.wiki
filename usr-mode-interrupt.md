@@ -59,3 +59,9 @@
 * 两种传统的process context下处理中断的方式
   * 单独的处理线程轮询（阻塞）
   * 类似signal：处理中断和进行其他计算的代码放在同一个线程中，当收到中断时线程切到中断处理的代码执行
+
+
+## Ring 3
+* CR3无法读写
+* IOPL=3时可IN，INS，OUT，OUTS，STI，CLI
+* TSS中设置I/O Permission Bit Map可以针对特定端口地址设置I/O权限
