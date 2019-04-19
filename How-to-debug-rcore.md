@@ -1,3 +1,4 @@
+Way #1:
 ```
 cd kernel
 make run arch=x86_64 mode=debug
@@ -11,4 +12,24 @@ gdb target/x86_64/debug/rcore
 (gdb) continue
 ## meet some crash
 (gdb) where
+```
+
+Way #2:
+```
+cd kernel
+make debug arch=x86_64 mode=debug
+```
+
+Way #3:
+```
+cd kernel
+make run arch=x86_64 mode=debug
+# in QEMU
+# Press C-a c
+/ # QEMU 3.1.0 monitor - type 'help' for more information
+(qemu) gdbserver
+Waiting for gdb connection on device 'tcp::1234'
+(qemu)
+# in another terminal
+gdb target/x86_64/debug/rcore -x ../tools/gdbinit
 ```
