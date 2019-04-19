@@ -1,0 +1,2 @@
+- kill qemu 
+ - `killall qemu-system-x86_64`
