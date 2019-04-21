@@ -34,8 +34,13 @@ Waiting for gdb connection on device 'tcp::1234'
 gdb target/x86_64/debug/rcore -x ../tools/gdbinit
 ```
 
-### test gcc 
+### test gcc The quickest way to install GCC on Alpine Linux is by issuing the following command:
 ```
+#for alpine linux
+apk update
+apk add build-base
+
+## test
 cd alpine-test
 #step1: produce dev1.i
 gcc -E env1.c -o env1.i
