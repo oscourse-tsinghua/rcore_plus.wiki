@@ -36,9 +36,11 @@ gdb target/x86_64/debug/rcore -x ../tools/gdbinit
 
 ### test gcc 
 ```
+cd alpine-test
 #step1: produce dev1.i
-gcc -E dev1.c
-
+gcc -E env1.c -o env1.i
+#OR
+/usr/libexec/gcc/x86_64-alpine-linux-musl/8.2.0/cc1 -E env1.c -o env1.i
 #step2: produce dev1.s
 /usr/libexec/gcc/x86_64-alpine-linux-musl/8.2.0/cc1 env1.i -o env1.s
 
