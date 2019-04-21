@@ -45,14 +45,14 @@ cd alpine-test
 #step1: produce dev1.i
 gcc -E env1.c -o env1.i
 #OR
-/usr/libexec/gcc/x86_64-alpine-linux-musl/8.2.0/cc1 -E env1.c -o env1.i
+/usr/libexec/gcc/x86_64-alpine-linux-musl/8.3.0/cc1 -E env1.c -o env1.i
 #step2: produce dev1.s
-/usr/libexec/gcc/x86_64-alpine-linux-musl/8.2.0/cc1 env1.i -o env1.s
+/usr/libexec/gcc/x86_64-alpine-linux-musl/8.3.0/cc1 env1.i -o env1.s
 
 #step3: produce dev1.o
  /usr/x86_64-alpine-linux-musl/bin/as env1.s -o env1.o
 
 #step4: produce dev1
-/usr/x86_64-alpine-linux-musl/bin/ld -dynamic-linker /lib/ld-musl-x86_64.so.1 /usr/lib/crt1.o /usr/lib/crtn.o /usr/lib/gcc/x86_64-alpine-linux-musl/8.2.0/crtbeginS.o /usr/lib/gcc/x86_64-alpine-linux-musl/8.2.0/crtendS.o env1.o -o env1 -lc -static
+/usr/x86_64-alpine-linux-musl/bin/ld -dynamic-linker /lib/ld-musl-x86_64.so.1 /usr/lib/crt1.o /usr/lib/crtn.o /usr/lib/gcc/x86_64-alpine-linux-musl/8.3.0/crtbeginS.o /usr/lib/gcc/x86_64-alpine-linux-musl/8.3.0/crtendS.o env1.o -o env1 -lc -static
 
 ```
