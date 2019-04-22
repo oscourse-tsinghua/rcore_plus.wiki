@@ -39,11 +39,16 @@ gdb target/x86_64/debug/rcore -x ../tools/gdbinit
 #for alpine linux
 apk update
 apk add build-base
-
-## test
-dynamic-based gcc tools 位于 /usr/bin目录下
-目前dynamic-based gcc 执行会出错
 ```
+## test dynamic_lib-based gcc
+dynamic_lib-based gcc tools 位于 /usr/bin目录下
+目前dynamic_lib-based gcc 执行会出错
+```
+### in rcore/kernel
+cd kernel 
+make run arch=x86_64 smp=1 mode=release LOG=debug
+## 就可以进入到rcore的执行中
+
 cd /test
 #step0: 用gcc 这个driver 执行fork+execve来测试下面的cc1/as/ld的具体执行过程
 gcc env1.c
