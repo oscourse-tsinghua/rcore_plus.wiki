@@ -41,7 +41,17 @@ apk update
 apk add build-base
 
 ## test
-cd alpine-test
+dynamic-based gcc tools 位于 /usr/bin目录下
+目前dynamic-based gcc 执行会出错
+```
+cd /test
+#step0: 用gcc 这个driver 执行fork+execve来测试下面的cc1/as/ld的具体执行过程
+gcc env1.c
+#或者 分步骤测试
+gcc -E env1.c -o env1.i
+gcc -S env1.i
+
+#或者 单独测试各个cc1/as/ld
 #step1: produce dev1.i
 gcc -E env1.c -o env1.i
 #OR
