@@ -5,6 +5,10 @@ make run arch=x86_64 mode=debug
 
 qemu-system-x86_64 -smp cores=4 -drive format=raw,file=target/x86_64/debug/bootimage.bin -serial mon:stdio -m 4G -device isa-debug-exit -drive format=qcow2,file=../user/build/x86_64.qcow2,media=disk,cache=writeback,id=sfsimg,if=none -device ahci,id=ahci0 -device ide-drive,drive=sfsimg,bus=ahci0.0 -nographic  -S -s
 
+OR ## for x86_64.qcow2
+
+qemu-system-x86_64 -smp cores=1 -drive format=raw,file=target/x86_64/release/bootimage.bin -serial mon:stdio -m 4G -device isa-debug-exit -drive format=qcow2,file=../user/build/x86_64.qcow2,media=disk,cache=writeback,id=sfsimg,if=none -device ahci,id=ahci0 -device ide-drive,drive=sfsimg,bus=ahci0.0 -nographic
+
 # in another terminal
 cd kernel
 gdb target/x86_64/debug/rcore 
