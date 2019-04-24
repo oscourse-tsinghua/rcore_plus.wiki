@@ -67,9 +67,9 @@ gcc -S env1.i
 #step1: produce dev1.i
 gcc -E env1.c -o env1.i
 #OR
-/usr/libexec/gcc/x86_64-alpine-linux-musl/8.3.0/cc1 -E env1.c -o env1.i
+/usr/libexec/gcc/x86_64-alpine-linux-musl/8.3.0/cc1 -E -quiet  env1.c -o env1.i
 #step2: produce dev1.s
-/usr/libexec/gcc/x86_64-alpine-linux-musl/8.3.0/cc1 env1.i -o env1.s
+/usr/libexec/gcc/x86_64-alpine-linux-musl/8.3.0/cc1 -quiet env1.i -o env1.s
 
 #step3: produce dev1.o
  /usr/x86_64-alpine-linux-musl/bin/as env1.s -o env1.o
