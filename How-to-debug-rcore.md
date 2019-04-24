@@ -12,7 +12,7 @@ qemu-system-x86_64 -smp cores=1 -drive format=raw,file=target/x86_64/release/boo
 # in another terminal
 cd kernel
 gdb target/x86_64/debug/rcore 
-(gdb) target :1234
+(gdb) target remote :1234
 (gdb) continue
 (gdb) b _start
 (gdb) continue
