@@ -79,6 +79,15 @@ gcc -E env1.c -o env1.i
 /usr/x86_64-alpine-linux-musl/bin/ld -dynamic-linker /lib/ld-musl-x86_64.so.1 /usr/lib/crt1.o /usr/lib/crtn.o /usr/lib/gcc/x86_64-alpine-linux-musl/8.3.0/crtbeginS.o /usr/lib/gcc/x86_64-alpine-linux-musl/8.3.0/crtendS.o env1.o -o env1 -lc -static
 
 ```
+
+## way3
+```
+#in ash  need setup PATH env var
+export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/x86_64-alpine-linux-musl/bin
+cd test
+gcc -o env1 env1.c
+```
+
 ## usr/kern mem layout
 in kernel/src/arch/x86_64/consts.rs
 
