@@ -183,3 +183,7 @@ cc1 反汇编 objdump -S cc1
 ```
 
 the source code of obstack_free is in gcc-8.3.0/libiberty/obstrack.c
+
+
+## reference
+- [程序的静态链接，动态链接和装载](http://www.cnblogs.com/acSzz/p/5743789.html)
