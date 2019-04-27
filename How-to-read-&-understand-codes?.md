@@ -22,7 +22,7 @@
 why 0x100? for double fault stack?
 
 
-## ProcessorInner
+- ProcessorInner
 ```
 struct ProcessorInner {
     id: usize,
@@ -31,3 +31,16 @@ struct ProcessorInner {
     manager: Arc<ThreadPool>,
 }
 ```
+
+- current_thread
+```
+/// Get current thread
+///
+/// FIXME: It's obviously unsafe to get &mut !
+pub fn current_thread() -> &'static mut Thread {
+    use core::mem::transmute;
+    let (process, _): (&mut Thread, *const ()) = unsafe { transmute(processor().context()) };
+    process
+}
+```
+context()?
