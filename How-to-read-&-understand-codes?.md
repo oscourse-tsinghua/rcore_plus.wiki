@@ -9,3 +9,14 @@
 
 - enlarge_heap()
 ?
+
+- Cpu::new 
+```
+        Cpu {
+            gdt: GlobalDescriptorTable::new(),
+            tss: TaskStateSegment::new(),
+            double_fault_stack: [0u8; 0x100],
+        }
+    }
+```
+why 0x100? for double fault stack?
