@@ -20,3 +20,14 @@
     }
 ```
 why 0x100? for double fault stack?
+
+
+## ProcessorInner
+```
+struct ProcessorInner {
+    id: usize,
+    proc: Option<(Tid, Box<Context>)>,
+    loop_context: Box<Context>,
+    manager: Arc<ThreadPool>,
+}
+```
