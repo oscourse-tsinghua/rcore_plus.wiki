@@ -44,3 +44,33 @@ pub fn current_thread() -> &'static mut Thread {
 }
 ```
 context()?
+
+- struct Thread in process/structs.rs, struct Thread in rcore-thread/thread_pool.rs, trait rcore_thread::thread_pool::Context in rcore-thread/thread_pool.rs 的关系？
+process::structs::Thread代表rcore中占用cpu动态运行的thread, 它需要实现trait rcore_thread::Context设定的函数switch_to，以完成线程之间的切换。rcore所有的线程集中在struct ThreadPool的threads: Vec<Mutex<Option<Thread>>>中。Vec<Mutex<Option<Thread>>>的Thread是指struct Thread in rcore-thread/thread_pool.rs。 rcore-thread::thread_pool::Thread包含了context: Option<Box<Context>>这个结构，这里的Option<Box<Context>>中的Context是指trait rcore_thread::thread_pool::Context，但用Box包起来了，所以实际上这个Box中包含两个内容(&mut process::structs::Thread, trait rcore_thread::thread_pool::Context的vtable of functions *const ()) 。下面的代码显示了如何通过Processor-->ProcessorInner-->proc: Option<(Tid, Box<Context>)>--> Thread的过程。
+
+```
+## in process/mod.rs
+pub fn current_thread() -> &'static mut Thread {
+    use core::mem::transmute;
+    let (process, _): (&mut Thread, *const ()) = unsafe { transmute(processor().context()) };
+    process
+}
+```
+
+- process,thread是如何释放的？
+```
+impl ThreadPool {
+...
+    fn exit_handler(&self, proc: &mut Thread) {
+        // wake up waiter
+        if let Some(waiter) = proc.waiter {
+            self.wakeup(waiter);
+        }
+        // drop its context 完成thread的释放，如果process的thread是最后一个，process也释放
+        proc.context = None;
+    }
+```
+1. ThreadPool::exit函数会设置thread的推出标记 self.set_status(tid, Status::Exited(code));
+
+2. Processor::run函数从switch_to中退出后，会进一步调用inner.manager.stop(tid, context);
+即这个ThreadPool::stop函数。这个stop函数在proc.status==Status::Exited(_)时，会调用exit_handler
