@@ -74,3 +74,19 @@ impl ThreadPool {
 
 2. Processor::run函数从switch_to中退出后，会进一步调用inner.manager.stop(tid, context);
 即这个ThreadPool::stop函数。这个stop函数在proc.status==Status::Exited(_)时，会调用exit_handler
+
+- `unsafe impl Send for MemoryArea {}` in memory_set/mod.rs
+为何是
+```
+#[derive(Debug, Clone)]
+pub struct MemoryArea {
+    start_addr: VirtAddr,
+...
+unsafe impl Send for MemoryArea {}
+```
+而不是
+```
+#[derive(Debug, Clone， Send)]
+pub struct MemoryArea {
+    start_addr: VirtAddr,
+```
