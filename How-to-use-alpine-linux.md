@@ -52,3 +52,8 @@ apk info #列出所有已安装的软件包
 apk info -a zlib #显示完整的软件包信息
 apk info --who-owns /sbin/lbu #显示指定文件属于的包
 ```
+
+## 加载光驱
+```
+mount -t iso9660 /dev/sr0 /mnt
+```
