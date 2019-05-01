@@ -57,3 +57,14 @@ apk info --who-owns /sbin/lbu #显示指定文件属于的包
 ```
 mount -t iso9660 /dev/sr0 /mnt
 ```
+
+## 安装alpine system
+推荐用virtualbox 虚拟机或docker安装最新版本alpine linux
+可参考
+- [alpine linux大致安装方法介绍1](https://blog.csdn.net/csdn_duomaomao/article/details/76053229)
+- [alpine linux大致安装方法介绍2](https://blog.csdn.net/csdn_duomaomao/article/details/76152416)
+
+安装基本系统后，再通过如下命令安装开发环境(gcc+rust)
+```
+apk add build-base rust cmake gcc g++ gdb llvm5-test-utils llvm5-static llvm5-dev llvm5 llvm5-libs zlib zlib-dev
+```
