@@ -68,3 +68,5 @@ mount -t iso9660 /dev/sr0 /mnt
 ```
 apk add build-base rust cmake gcc g++ gdb llvm5-test-utils llvm5-static llvm5-dev llvm5 llvm5-libs zlib zlib-dev
 ```
+## 升级到edge
+- https://wiki.alpinelinux.org/wiki/Include:Upgrading_to_Edge
